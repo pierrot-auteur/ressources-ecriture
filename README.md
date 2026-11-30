@@ -2,7 +2,7 @@
 
 Boîte à outils personnelle sous forme de site statique regroupant mes pense-bêtes typographiques et mes modèles de documents pour **novelWriter**.
 
-🌐 **Accès en ligne :** [https://github.io](https://github.io)
+🌐 **Accès en ligne :** [site web](https://pierrot-auteur.github.io/ressources-ecriture/)
 
 ## Structure du projet
 
