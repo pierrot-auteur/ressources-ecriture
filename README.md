@@ -11,4 +11,4 @@ Boîte à outils personnelle regroupant mes pense-bêtes typographiques et mes m
 
 1. Créer un nouveau projet dans **novelWriter**.
 2. Créer le dossier racine **Modèles** (_Templates_).
-3. Créer un document de type **Note** nommé `Modèle Personnage` et y coller le contenu de `modeles-novelwriter/modele-personnage.md`.
+3. Créer un document de type **Note** nommé `Modèle Personnage` et y coller le contenu de `modeles-novelwriter/modele-fiche-personnage.md`.

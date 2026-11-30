@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modèle de fiche personnage — novelWriter</title>
+    <link rel="stylesheet" href="../assets/css/index.css" />
+    <link rel="stylesheet" href="modele-fiche-personnage.css" />
+  </head>
+  <body>
+    <div id="app-nav" data-base-path=".."></div>
+
+    <div class="app-wrapper">
+      <nav class="breadcrumb" aria-label="Fil d’Ariane">
+        <a href="../index.html" class="breadcrumb__link">&larr; Accueil</a>
+        <span>/</span>
+        <span>Modèles novelWriter</span>
+        <span>/</span>
+        <span>Fiche personnage</span>
+      </nav>
+
+      <header class="doc-header">
+        <div>
+          <h1 class="doc-header__title">Modèle de fiche personnage</h1>
+          <p class="doc-header__hint">
+            Source : <code>modele-fiche-personnage.md</code> &bull; À coller
+            dans le dossier <em>Modèles</em> de <strong>novelWriter</strong>.
+          </p>
+        </div>
+        <div class="doc-actions">
+          <a
+            href="modele-fiche-personnage.md"
+            download
+            class="btn btn--secondary"
+            >Télécharger .md</a
+          >
+          <button type="button" id="btn-copy-md" class="btn btn--primary">
+            Copier le modèle
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="sheet-section">
+          <h2 class="sheet-section__title">Aperçu du modèle Markdown</h2>
+          <pre
+            id="md-viewer-content"
+            class="md-viewer md-viewer--template"
+            data-md-src="modele-fiche-personnage.md"
+          >
+Chargement du modèle...</pre
+          >
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="../assets/js/index.js"></script>
+  </body>
+</html>

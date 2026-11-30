@@ -1,0 +1,128 @@
+/* ==========================================================================
+   Composants réutilisables (Boutons, Cartes d'index, Visionneuse MD)
+   ========================================================================== */
+.doc-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.55rem 1rem;
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.btn--primary {
+  background-color: var(--color-accent-brand);
+  color: #ffffff;
+}
+
+.btn--primary:hover {
+  background-color: var(--color-accent-brand-hover);
+}
+
+.btn--secondary {
+  background-color: var(--color-code-bg);
+  color: var(--color-primary);
+  border: 1px solid var(--color-code-border);
+}
+
+.btn--secondary:hover {
+  background-color: var(--color-border);
+}
+
+@media print {
+  .doc-actions {
+    display: none;
+  }
+}
+
+.resource-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.resource-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background-color: var(--color-bg-app);
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  padding: var(--space-sm) var(--space-md);
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease,
+    transform 0.1s ease;
+}
+
+.resource-card:hover {
+  border-color: var(--color-accent-brand);
+  background-color: var(--color-surface);
+  transform: translateY(-1px);
+}
+
+.resource-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-2xs);
+}
+
+.resource-card__title {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--color-primary);
+}
+
+.resource-card:hover .resource-card__title {
+  color: var(--color-accent-brand);
+}
+
+.resource-card__badge {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-accent-brand);
+  background-color: var(--color-badge-bg);
+  border: 1px solid var(--color-badge-border);
+  border-radius: 0.35rem;
+  padding: 0.1rem 0.45rem;
+  white-space: nowrap;
+}
+
+.resource-card__desc {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--color-muted);
+  line-height: 1.45;
+}
+
+.md-viewer {
+  background-color: var(--color-code-bg);
+  border: 1px solid var(--color-code-border);
+  border-radius: 0.5rem;
+  padding: var(--space-md);
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--color-glyph);
+  white-space: pre-wrap;
+  overflow-x: auto;
+}
