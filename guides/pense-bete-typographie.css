@@ -1,0 +1,30 @@
+/* ==========================================================================
+   Styles spécifiques : Pense-bête typographique
+   ========================================================================== */
+.glyph {
+  display: inline-block;
+  min-width: 1.1em;
+  font-size: 1.18em;
+  font-weight: 700;
+  color: var(--color-glyph);
+}
+
+.kbd-code {
+  color: var(--color-glyph);
+  white-space: nowrap;
+}
+
+.accent-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-xs) var(--space-sm);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.accent-grid__item {
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
+}
