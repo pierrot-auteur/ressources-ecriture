@@ -5,12 +5,19 @@ weight: 10
 description: "Structure Markdown vierge pour documenter un personnage dans novelWriter."
 ---
 
-Source du modèle : <code>modele-fiche-personnage.md</code>. À coller dans le dossier **Modèles** de novelWriter.
-
+<section class="sheet-section">
+<h2>Utiliser ce modèle dans novelWriter</h2>
+<ol>
+  <li>Dans le projet, ouvrir ou créer le dossier racine <strong>Modèles</strong> (<em>Templates</em>).</li>
+  <li>Créer une <strong>Note</strong> dans ce dossier.</li>
+  <li>Cliquer sur <strong>Copier le modèle</strong> ci-dessous, puis coller le contenu dans la Note.</li>
+</ol>
+<p>Pour conserver le fichier Markdown, utiliser <strong>Télécharger .md</strong>.</p>
 <div class="doc-actions">
   <a href="{{< relurl "modeles/modele-fiche-personnage.md" >}}" download class="btn btn--secondary">Télécharger .md</a>
   <button type="button" id="btn-copy-md" class="btn btn--primary" data-md-src="{{< relurl "modeles/modele-fiche-personnage.md" >}}">Copier le modèle</button>
 </div>
+</section>
 {{< script "js/custom.js" >}}
 
 <section class="sheet-section">
