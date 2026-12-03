@@ -1,0 +1,148 @@
+.marginpar {
+    --marginparwidth: 61.803398%;
+    position: relative;
+    left: calc(var(--marginparwidth) + 1.618pc);
+    float: right;
+    clear: right;
+    margin-right: 0;
+    margin-left: calc(var(--marginparwidth) * -1);
+    width: var(--marginparwidth);
+    font-size: var(--small);
+    font-style: italic;
+}
+
+.marginpar.abs {
+    --marginparwidth: 38.196602%;
+    left: unset;
+    padding-left: 1.618pc;
+}
+
+nav details > summary::after,
+.marginpar-ctrl + label::before {
+    --tst: 200ms ease-out;
+    position: relative;
+    top: 0.23em;
+    align-self: center;
+    -webkit-transition: var(--tst);
+            transition: var(--tst);
+    margin-left: auto;
+    background: linear-gradient(to top, transparent 49%, var(--mid) 51%);
+    -webkit-background-clip: text;
+            background-clip: text;
+    color: transparent;
+    font: 8pt 'base-ui';
+    content: '\e913';
+}
+
+nav details[open] > summary::after,
+.marginpar-ctrl:checked + label::before,
+#menu:checked + label,
+#has-a11y[open] summary {
+    --anm: blinking 3s step-end infinite;
+    top: 0;
+    background: unset;
+    -webkit-animation: var(--anm);
+            animation: var(--anm);
+    color: var(--ac);
+}
+
+.marginpar-ctrl + .has-counter::before {
+    position: unset;
+    counter-increment: marginnote;
+}
+
+.marginpar-ctrl + .has-counter::before,
+.has-counter + .marginpar::before {
+    --anm: unset !important;
+    display: inline-block !important;
+    vertical-align: super;
+    color: inherit !important;
+    font: .7rem normal inherit;
+    content: '[' counter(marginnote) ']' !important;
+}
+
+.has-counter + .marginpar::before {
+    position: absolute;
+    left: -1.618pc;
+    padding-top: 1ex;
+    width: 1.618pc;
+    text-align: center;
+}
+
+.list ul.inline > li,
+.list ul.inline::before,
+.marginpar-ctrl + label {
+    display: none;
+    border-radius: 3pt;
+}
+
+.marginpar-ctrl + label.has-counter {
+    display: unset;
+}
+
+li > article,
+nav details[open] > ul,
+.marginpar-ctrl:checked + label + .marginpar,
+#menu:checked + label ~ * {
+    --anm: expand 99ms forwards;
+    --tso: top;
+    -webkit-transform-origin: var(--tso);
+            transform-origin: var(--tso);
+}
+
+#menu,
+body > input,
+.marginpar-ctrl {
+    position: absolute;
+    clip-path: circle(0);
+}
+
+li > article,
+nav details[open] > ul,
+.marginpar-ctrl:checked + label + .marginpar,
+#logo #logotype__text,
+nav details > summary,
+a {
+    -webkit-animation: var(--anm);
+            animation: var(--anm);
+}
+
+#lightSwitchIndicator:hover,
+.marginpar-ctrl:focus + label {
+    color: var(--ac);
+    background: #8888;
+}
+
+@media screen and (max-width: 640px) {
+    .marginpar-ctrl + label {
+        display: inline-flex;
+        padding: 2pt 1pt 0;
+        color: var(--ac);
+    }
+
+    .marginpar-ctrl + label::before {
+        --mid: var(--ac);
+        display: block !important;
+        position: unset;
+        left: 0;
+    }
+
+    .marginpar-ctrl:checked + label::before {
+        --anm: unset;
+    }
+
+    .marginpar,
+    .marginpar.abs,
+    #menu ~ * {
+        --marginparwidth: 100%;
+        display: none;
+        float: unset;
+    }
+
+    .marginpar-ctrl:checked + label + .marginpar {
+        display: block;
+        position: unset;
+        margin: 0 1.618pc 1ex;
+        padding: 0 1.618pc 0 0;
+    }
+}

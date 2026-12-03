@@ -1,0 +1,64 @@
+baseURL = "https://pierrot-auteur.github.io/ressources-ecriture/"
+title = "Ressources d’écriture"
+locale = "fr-FR"
+defaultContentLanguage = "fr"
+enableGitInfo = true
+enableRobotsTXT = true
+theme = "hugo-foxx"
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[params]
+title = "Ressources d’écriture"
+description = "Repères typographiques, modèles prêts à copier et guides de configuration pour novelWriter."
+
+[params.author]
+name = "Ressources d’écriture"
+
+[params.home]
+disableSlide = true
+disableListing = true
+
+[params.search]
+enable = true
+pagefind = false
+
+[[menus.main]]
+name = "Guides"
+identifier = "guides"
+pageRef = "/guides"
+weight = 10
+
+[[menus.main]]
+name = "Pense-bête typographique"
+identifier = "pense-bete-typographie"
+pageRef = "/guides/pense-bete-typographie"
+parent = "guides"
+weight = 10
+
+[[menus.main]]
+name = "Ressources novelWriter"
+identifier = "novel-writing"
+pageRef = "/modeles-novelwriter"
+weight = 20
+
+[[menus.main]]
+name = "Modèle de fiche personnage"
+identifier = "modele-fiche-personnage"
+pageRef = "/modeles-novelwriter/modele-fiche-personnage"
+parent = "novel-writing"
+weight = 10
+
+[[menus.main]]
+name = "Correcteur orthographique (Windows)"
+identifier = "correcteur-orthographique-windows"
+pageRef = "/modeles-novelwriter/configuration-correcteur-orthographique-windows"
+parent = "novel-writing"
+weight = 20
+
+[[menus.main]]
+name = "GitHub"
+identifier = "github"
+url = "https://github.com/pierrot-auteur/ressources-ecriture"
+weight = 30

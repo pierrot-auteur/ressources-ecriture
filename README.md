@@ -1,23 +1,32 @@
 # Ressources d'écriture
 
-Boîte à outils personnelle sous forme de site statique regroupant mes pense-bêtes typographiques et mes modèles de documents pour **novelWriter**.
+Boîte à outils personnelle construite avec **Hugo** et le thème [Hugo Foxx](https://github.com/foxihd/hugo-foxx), regroupant mes pense-bêtes typographiques et mes modèles de documents pour **novelWriter**.
 
 🌐 **Accès en ligne :** [site web](https://pierrot-auteur.github.io/ressources-ecriture/)
 
 ## Structure du projet
 
-- `index.html` : Page d'accueil du site statique.
-- `guides/pense-bete-typographie.html` : Pense-bête typographique et codes Windows, avec aperçu avant impression et export PDF (A4 paysage, 2 colonnes).
-- `modeles-novelwriter/modele-fiche-personnage.html` : Visionneuse web avec copie en un clic et téléchargement direct du modèle.
-- `modeles-novelwriter/modele-fiche-personnage.md` : Source Markdown vierge de la fiche personnage.
-- `assets/` : Feuilles de style CSS modulaires et scripts JavaScript natifs (navigation, aperçu impression, chargement Markdown).
+- `hugo.toml` : configuration du site.
+- `themes/hugo-foxx/` : thème Hugo Foxx, installé comme sous-module Git.
+- `content/` : pages Markdown rangées dans les sections `Guides` et `novelWriting`.
+- `static/modeles/` : fichiers sources téléchargeables.
+- `assets/css/hugo-foxx/custom.css` : adaptations visuelles.
+- `static/js/custom.js` : aperçu impression et copie du modèle Markdown.
+- `.github/workflows/hugo.yml` : compilation et déploiement GitHub Pages.
 
 ## Consultation en local
 
-Ce site utilise des modules JavaScript (`type="module"`) et l'API `fetch` pour charger les fichiers Markdown. Pour le tester en local, ouvrez le dossier via un serveur HTTP (par exemple l'extension _Live Server_ dans VS Code ou `python -m http.server`).
+Hugo 0.141 ou supérieur est requis.
+
+```sh
+git submodule add --branch main https://github.com/foxihd/hugo-foxx themes/hugo-foxx
+hugo server
+```
+
+Après un clonage ultérieur du dépôt, initialisez le sous-module avec `git submodule update --init --recursive`.
 
 ## Utilisation d'un modèle dans novelWriter
 
-1. Ouvrir `modeles-novelwriter/modele-fiche-personnage.html` et cliquer sur **Copier le modèle**.
+1. Ouvrir la page **Modèle de fiche personnage** et cliquer sur **Copier le modèle**.
 2. Dans **novelWriter**, créer ou ouvrir le dossier racine **Modèles** (_Templates_).
 3. Créer un document de type **Note** nommé `Modèle Personnage` et y coller le contenu.

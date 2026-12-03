@@ -1,20 +1,17 @@
-export async function initMdViewer() {
+async function initMdViewer() {
   const codeBlock = document.getElementById("md-viewer-content");
   const copyBtn = document.getElementById("btn-copy-md");
   if (!codeBlock) return;
 
   const mdPath = codeBlock.getAttribute("data-md-src");
-
   if (mdPath) {
     try {
       const response = await fetch(mdPath);
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const text = await response.text();
-      codeBlock.textContent = text;
+      codeBlock.textContent = await response.text();
     } catch (error) {
       codeBlock.textContent =
-        "Impossible de charger le fichier Markdown automatiquement.\n" +
-        "Note : ouvrez ce site via GitHub Pages ou un serveur local (http://localhost) pour autoriser la lecture des fichiers .md.";
+        "Impossible de charger le fichier Markdown automatiquement.";
     }
   }
 
@@ -27,9 +24,13 @@ export async function initMdViewer() {
         setTimeout(() => {
           copyBtn.textContent = originalText;
         }, 2000);
-      } catch (err) {
+      } catch (error) {
         copyBtn.textContent = "Erreur lors de la copie";
       }
     });
   }
 }
+
+document.addEventListener("DOMContentLoaded", () => {
+  initMdViewer();
+});

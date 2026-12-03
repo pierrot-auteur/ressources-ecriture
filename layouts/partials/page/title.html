@@ -1,0 +1,18 @@
+{{- $subtitle := .Params.Subtitle }}
+{{- $isPost := eq (lower .Params.type) (or "post" "articles") }}
+{{- if $subtitle }}
+<hgroup>
+    <h1 id="title"
+        {{- if $isPost }}
+            data-pagefind-meta="title"
+        {{- end }}
+        >{{ .Title }}</h1>
+    <i class="subtitle" role="doc-subtitle">{{ $subtitle }}</i>
+</hgroup>
+{{- else }}
+<h1 id="title"
+    {{- if $isPost }}
+        data-pagefind-meta="title"
+    {{- end }}
+    >{{ .Title }}</h1>
+{{- end }}
