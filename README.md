@@ -41,7 +41,7 @@ Pour vérifier la version de production localement, exécuter `hugo --gc --minif
 
 ## Déploiement sur GitHub Pages
 
-Dans les paramètres du dépôt GitHub, choisir **Settings > Pages > Build and deployment > Source: GitHub Actions**. Le workflow `.github/workflows/hugo.yml` compile le site et le déploie automatiquement à chaque push sur `main`. Il peut aussi être lancé manuellement depuis l’onglet **Actions**.
+Dans les paramètres du dépôt GitHub, choisir **Settings > Pages > Build and deployment > Source: GitHub Actions**. Le workflow `.github/workflows/hugo-ci.yml` compile les pull requests vers `main` sans déployer. Une fois ce workflow présent sur `main`, il se lancera automatiquement sur les prochaines PR. Le workflow `.github/workflows/hugo.yml` compile et déploie le site à chaque push sur `main` ; il peut aussi être lancé manuellement depuis l’onglet **Actions**.
 
 L’adresse du site et son chemin de base sont configurés dans `hugo.toml`. Le workflow reconstruit le site à chaque déploiement : il n’est pas nécessaire de versionner `public/`.
 
