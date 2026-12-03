@@ -1,0 +1,92 @@
+baseURL = "https://pierrot-auteur.github.io/ressources-ecriture/"
+title = "Ressources d’écriture"
+defaultContentLanguage = "fr"
+enableGitInfo = true
+enableRobotsTXT = true
+theme = "hugo-foxx"
+
+[languages.fr]
+locale = "fr-FR"
+
+[markup.goldmark.renderer]
+# Autorise le HTML des pages éditoriales de confiance ; voir le README.
+unsafe = true
+
+[params]
+description = "Conseils d’écriture, repères typographiques et ressources pour novelWriter."
+
+[params.style.light]
+ac = "#355240"
+
+[params.style.dark]
+ac = "#91c99d"
+
+[params.author]
+name = "Ressources d’écriture"
+
+[params.home]
+disableSlide = true
+disableListing = true
+
+[params.search]
+enable = true
+pagefind = false
+
+[[menus.main]]
+name = "Guides"
+identifier = "guides"
+pageRef = "/guides"
+weight = 10
+
+[[menus.main]]
+name = "Pense-bête typographique"
+identifier = "pense-bete-typographie"
+pageRef = "/pense-bete-typographie"
+weight = 30
+
+[[menus.main]]
+name = "Voix narrative et point de vue"
+identifier = "voix-narrative-et-point-de-vue"
+pageRef = "/guides/voix-narrative-et-point-de-vue"
+parent = "guides"
+weight = 10
+
+[[menus.main]]
+name = "Les temps du récit"
+identifier = "temps-du-recit"
+pageRef = "/guides/temps-du-recit"
+parent = "guides"
+weight = 20
+
+[[menus.main]]
+name = "Dialogues dans un roman"
+identifier = "dialogues-dans-un-roman"
+pageRef = "/guides/dialogues-dans-un-roman"
+parent = "guides"
+weight = 30
+
+[[menus.main]]
+name = "Ressources novelWriter"
+identifier = "novel-writing"
+pageRef = "/modeles-novelwriter"
+weight = 20
+
+[[menus.main]]
+name = "Modèle de fiche personnage"
+identifier = "modele-fiche-personnage"
+pageRef = "/modeles-novelwriter/modele-fiche-personnage"
+parent = "novel-writing"
+weight = 10
+
+[[menus.main]]
+name = "Correcteur orthographique (Windows)"
+identifier = "correcteur-orthographique-windows"
+pageRef = "/modeles-novelwriter/configuration-correcteur-orthographique-windows"
+parent = "novel-writing"
+weight = 20
+
+[[menus.main]]
+name = "GitHub"
+identifier = "github"
+url = "https://github.com/pierrot-auteur/ressources-ecriture"
+weight = 40

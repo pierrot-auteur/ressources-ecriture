@@ -1,0 +1,18 @@
+{{- $subtitle := .Params.Subtitle }}
+{{- $hasPagefindTitle := in (slice "post" "posts" "article" "articles") (lower .Params.type) }}
+{{- if $subtitle }}
+<hgroup>
+    <h1 id="title"
+        {{- if $hasPagefindTitle }}
+            data-pagefind-meta="title"
+        {{- end }}
+        >{{ .Title }}</h1>
+    <i class="subtitle" role="doc-subtitle">{{ $subtitle }}</i>
+</hgroup>
+{{- else }}
+<h1 id="title"
+    {{- if $hasPagefindTitle }}
+        data-pagefind-meta="title"
+    {{- end }}
+    >{{ .Title }}</h1>
+{{- end }}

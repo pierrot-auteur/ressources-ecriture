@@ -1,0 +1,4 @@
+[submodule "themes/hugo-foxx"]
+	path = themes/hugo-foxx
+	url = https://github.com/foxihd/hugo-foxx
+	branch = main
