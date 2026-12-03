@@ -2,7 +2,7 @@
 title: "Pense-bête typographique et codes Windows"
 date: 2026-12-03
 weight: 10
-description: "Guillemets, tirets, espaces insécables, règles d’édition et raccourcis novelWriter."
+description: "Guillemets, tirets, espaces insécables, repères d’édition et saisie typographique dans novelWriter."
 ---
 
 <div class="doc-actions">
@@ -15,8 +15,8 @@ description: "Guillemets, tirets, espaces insécables, règles d’édition et r
 
 ## Guillemets, tirets et ponctuation
 
-- <span class="glyph">«</span> <code class="kbd-code">Alt + 0171</code> — Guillemet ouvrant, suivi d’une espace insécable en France.
-- <span class="glyph">»</span> <code class="kbd-code">Alt + 0187</code> — Guillemet fermant, précédé d’une espace insécable en France.
+- <span class="glyph">«</span> <code class="kbd-code">Alt + 0171</code> — Guillemet ouvrant, suivi d’une espace insécable.
+- <span class="glyph">»</span> <code class="kbd-code">Alt + 0187</code> — Guillemet fermant, précédé d’une espace insécable.
 - <span class="glyph">—</span> <code class="kbd-code">Alt + 0151</code> — Tiret cadratin ; introduit une réplique de dialogue.
 - <span class="glyph">–</span> <code class="kbd-code">Alt + 0150</code> — Tiret demi-cadratin pour une incise.
 - <span class="glyph">…</span> <code class="kbd-code">Alt + 0133</code> — Points de suspension, toujours collés au mot précédent.
@@ -25,11 +25,11 @@ description: "Guillemets, tirets, espaces insécables, règles d’édition et r
 </section>
 <section class="sheet-section">
 
-## L’espace insécable
+## Espaces insécables et usages
 
 Code Windows : <code class="kbd-code">Alt + 0160</code>.
 
-- **Ponctuation double** : avant `:`, `;`, `!` et `?`. En Suisse, pas d’espace avant `:`.
+- **Ponctuation double** : espace insécable avant `:`, `;`, `!` et `?`.
 - **Guillemets français** : après `«` et avant `»`.
 - **Nombres et unités** : 15&nbsp;km, chapitre&nbsp;IV, Louis&nbsp;XIV.
 - **Titres de civilité** : M.&nbsp;Dupond, Mme&nbsp;Martin.
@@ -37,7 +37,7 @@ Code Windows : <code class="kbd-code">Alt + 0160</code>.
 </section>
 <section class="sheet-section">
 
-## Règles rapides d’édition littéraire
+## Repères de rédaction
 
 - **Incises de dialogue** : encadrées de virgules et en minuscule, même après `?` ou `!` — «&nbsp;Tu viens&nbsp;?&nbsp;» demanda-t-il.
 - **Nombres** : en toutes lettres dans la narration, sauf dates et heures.
@@ -47,7 +47,7 @@ Code Windows : <code class="kbd-code">Alt + 0160</code>.
 </section>
 <section class="sheet-section">
 
-## Majuscules accentuées et ligatures
+## Lettres accentuées et ligatures
 
 <ul class="accent-grid">
   <li><span class="glyph">É</span> <code>Alt + 0201</code></li>
@@ -70,12 +70,10 @@ Code Windows : <code class="kbd-code">Alt + 0160</code>.
 </section>
 <section class="sheet-section">
 
-## Raccourcis automatiques dans novelWriter
+## Saisie typographique dans novelWriter
 
-- `---` → <span class="glyph">—</span> — tiret cadratin.
-- `--` → <span class="glyph">–</span> — tiret demi-cadratin.
-- `...` → <span class="glyph">…</span> — points de suspension.
-- `Ctrl + K` puis `Espace` → insère une espace insécable.
+- **Remplacements automatiques** (si activés dans les préférences) : `--` → <span class="glyph">–</span>, `---` → <span class="glyph">—</span> et `...` → <span class="glyph">…</span>.
+- **Espace insécable** : `Ctrl + K` puis `Espace`.
 
 </section>
 </div>

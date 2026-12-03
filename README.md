@@ -8,22 +8,35 @@ Boîte à outils personnelle construite avec **Hugo** et le thème [Hugo Foxx](h
 
 - `hugo.toml` : configuration du site.
 - `themes/hugo-foxx/` : thème Hugo Foxx, installé comme sous-module Git.
-- `content/` : pages Markdown rangées dans les sections `Guides` et `novelWriting`.
+- `content/` : pages Markdown rangées dans les sections `Guides` et `Ressources novelWriter`.
 - `static/modeles/` : fichiers sources téléchargeables.
 - `assets/css/hugo-foxx/custom.css` : adaptations visuelles.
-- `static/js/custom.js` : aperçu impression et copie du modèle Markdown.
+- `static/js/custom.js` : chargement et copie du modèle Markdown.
 - `.github/workflows/hugo.yml` : compilation et déploiement GitHub Pages.
 
-## Consultation en local
+## Développement local
 
-Hugo 0.141 ou supérieur est requis.
+Hugo Extended 0.168 ou supérieur est requis. Pour cloner le dépôt avec le thème :
 
 ```sh
-git submodule add --branch main https://github.com/foxihd/hugo-foxx themes/hugo-foxx
+git clone --recurse-submodules https://github.com/pierrot-auteur/ressources-ecriture.git
+cd ressources-ecriture
 hugo server
 ```
 
-Après un clonage ultérieur du dépôt, initialisez le sous-module avec `git submodule update --init --recursive`.
+Si le dépôt est déjà cloné sans son thème, initialisez le sous-module avec :
+
+```sh
+git submodule update --init --recursive
+```
+
+Pour vérifier la version de production localement, exécutez `hugo --gc --minify`. Le site généré se trouve dans `public/`, dossier qui n’a pas à être commité.
+
+## Déploiement sur GitHub Pages
+
+Dans les paramètres du dépôt GitHub, choisissez **Settings > Pages > Build and deployment > Source: GitHub Actions**. Le workflow `.github/workflows/hugo.yml` compile le site et le déploie automatiquement à chaque push sur `main`. Il peut aussi être lancé manuellement depuis l’onglet **Actions**.
+
+L’adresse du site et son chemin de base sont configurés dans `hugo.toml`. Le workflow reconstruit le site à chaque déploiement : il n’est pas nécessaire de versionner `public/`.
 
 ## Utilisation d'un modèle dans novelWriter
 
