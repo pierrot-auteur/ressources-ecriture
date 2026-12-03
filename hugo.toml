@@ -13,6 +13,12 @@ unsafe = true
 title = "Ressources d’écriture"
 description = "Conseils d’écriture, repères typographiques et ressources pour novelWriter."
 
+[params.style.light]
+ac = "#355240"
+
+[params.style.dark]
+ac = "#91c99d"
+
 [params.author]
 name = "Ressources d’écriture"
 
