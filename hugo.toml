@@ -33,22 +33,7 @@ weight = 10
 [[menus.main]]
 name = "Pense-bête typographique"
 identifier = "pense-bete-typographie"
-pageRef = "/guides/pense-bete-typographie"
-parent = "guides"
-weight = 10
-
-[[menus.main]]
-name = "Dialogues dans un roman"
-identifier = "dialogues-dans-un-roman"
-pageRef = "/guides/dialogues-dans-un-roman"
-parent = "guides"
-weight = 20
-
-[[menus.main]]
-name = "Les temps du récit"
-identifier = "temps-du-recit"
-pageRef = "/guides/temps-du-recit"
-parent = "guides"
+pageRef = "/pense-bete-typographie"
 weight = 30
 
 [[menus.main]]
@@ -56,7 +41,21 @@ name = "Voix narrative et point de vue"
 identifier = "voix-narrative-et-point-de-vue"
 pageRef = "/guides/voix-narrative-et-point-de-vue"
 parent = "guides"
-weight = 40
+weight = 10
+
+[[menus.main]]
+name = "Les temps du récit"
+identifier = "temps-du-recit"
+pageRef = "/guides/temps-du-recit"
+parent = "guides"
+weight = 20
+
+[[menus.main]]
+name = "Dialogues dans un roman"
+identifier = "dialogues-dans-un-roman"
+pageRef = "/guides/dialogues-dans-un-roman"
+parent = "guides"
+weight = 30
 
 [[menus.main]]
 name = "Ressources novelWriter"
@@ -82,4 +81,4 @@ weight = 20
 name = "GitHub"
 identifier = "github"
 url = "https://github.com/pierrot-auteur/ressources-ecriture"
-weight = 30
+weight = 40

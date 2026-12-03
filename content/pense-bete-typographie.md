@@ -3,6 +3,8 @@ title: "Pense-bête typographique et codes Windows"
 date: 2026-12-03
 weight: 10
 description: "Guillemets, tirets, espaces insécables, repères d’édition et saisie typographique dans novelWriter."
+aliases:
+  - /guides/pense-bete-typographie/
 ---
 
 <div class="doc-actions">

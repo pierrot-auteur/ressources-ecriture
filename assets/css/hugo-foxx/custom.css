@@ -9,6 +9,48 @@
   display: none;
 }
 
+@media only screen and (min-width: 1025px) {
+  #main-menu {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+  }
+
+  #main-menu > ul.presentation {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+  }
+
+  #main-menu > ul.presentation > li:last-child {
+    margin-top: auto;
+    border-top: 1px solid var(--mid);
+    padding-top: 0.75rem;
+  }
+}
+
+#main-menu > ul.presentation > li.menu-parent {
+  position: relative;
+}
+
+#main-menu > ul.presentation > li.menu-parent > a {
+  display: inline-block;
+  padding-right: 2.25rem;
+  width: calc(100% - 2.25rem);
+}
+
+#main-menu > ul.presentation > li.menu-parent > details > summary {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 2rem;
+  height: 1.618em;
+}
+
+#main-menu > ul.presentation > li.menu-parent > details > ul.presentation {
+  margin-top: 0.5rem;
+}
+
 #main-article .content > p.dialogue-guide-text,
 #main-article .content > p.guide-fullwidth {
   width: 100%;
