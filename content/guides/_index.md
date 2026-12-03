@@ -2,7 +2,7 @@
 title: "Guides"
 weight: 10
 bookCollapseSection: false
-subtitle: "Repères d’écriture et règles typographiques."
+subtitle: "Fiches pratiques pour écrire et réviser un roman."
 ---
 
-Fiches de référence et pense-bêtes pour l’écriture.
+Repères sur la narration, les dialogues, la typographie et les outils d’écriture.

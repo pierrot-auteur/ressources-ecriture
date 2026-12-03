@@ -9,7 +9,8 @@
   display: none;
 }
 
-#main-article .content > p.dialogue-guide-text {
+#main-article .content > p.dialogue-guide-text,
+#main-article .content > p.guide-fullwidth {
   width: 100%;
 }
 
@@ -77,11 +78,13 @@
   font-size: 1.12rem;
 }
 
-#main-article .content .dialogue-example p {
+#main-article .content .dialogue-example p,
+#main-article .content .text-example p {
   text-indent: 0;
 }
 
-#main-article .content .dialogue-example {
+#main-article .content .dialogue-example,
+#main-article .content .text-example {
   width: 100%;
   margin: 0.75rem 0 0;
   border-left: 3px solid var(--ac);
@@ -90,7 +93,8 @@
   background: #80808014;
 }
 
-#main-article .content .dialogue-example p + p {
+#main-article .content .dialogue-example p + p,
+#main-article .content .text-example p + p {
   margin-top: 0.6rem;
 }
 

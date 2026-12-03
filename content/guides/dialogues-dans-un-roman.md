@@ -42,6 +42,8 @@ description: "Présenter les dialogues d’un roman et les articuler avec la nar
 - Une incise : commencer par une minuscule (« demanda Marc »), même après un point d’interrogation ou d’exclamation.
 - Une action : phrase de narration, avec sa propre ponctuation.
 
+<p class="dialogue-guide-text">Les temps d’une réplique directe suivent la situation du personnage ; ils peuvent différer de ceux de la narration. Pour des exemples, consulter <a href="{{< ref "temps-du-recit.md" >}}">Les temps du récit</a>.</p>
+
 ## Marquer les changements de locuteur
 
 <p class="dialogue-guide-text">Dans une présentation avec tirets, chaque nouvelle prise de parole commence sur un nouveau paragraphe, par un tiret cadratin. Les paragraphes de narration restent sans tiret.</p>

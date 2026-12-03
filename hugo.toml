@@ -11,7 +11,7 @@ unsafe = true
 
 [params]
 title = "Ressources d’écriture"
-description = "Repères typographiques, modèles prêts à copier et guides de configuration pour novelWriter."
+description = "Conseils d’écriture, repères typographiques et ressources pour novelWriter."
 
 [params.author]
 name = "Ressources d’écriture"
@@ -43,6 +43,20 @@ identifier = "dialogues-dans-un-roman"
 pageRef = "/guides/dialogues-dans-un-roman"
 parent = "guides"
 weight = 20
+
+[[menus.main]]
+name = "Les temps du récit"
+identifier = "temps-du-recit"
+pageRef = "/guides/temps-du-recit"
+parent = "guides"
+weight = 30
+
+[[menus.main]]
+name = "Voix narrative et point de vue"
+identifier = "voix-narrative-et-point-de-vue"
+pageRef = "/guides/voix-narrative-et-point-de-vue"
+parent = "guides"
+weight = 40
 
 [[menus.main]]
 name = "Ressources novelWriter"
