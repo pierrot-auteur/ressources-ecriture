@@ -1,3 +1,23 @@
+function bindCopyButton(button, getText, copiedText, errorText) {
+  const originalText = button.textContent;
+  let resetTimeout;
+
+  button.addEventListener("click", async () => {
+    window.clearTimeout(resetTimeout);
+
+    try {
+      await navigator.clipboard.writeText(getText());
+      button.textContent = copiedText;
+    } catch (error) {
+      button.textContent = errorText;
+    }
+
+    resetTimeout = window.setTimeout(() => {
+      button.textContent = originalText;
+    }, 2000);
+  });
+}
+
 async function initMdViewer() {
   const codeBlock = document.getElementById("md-viewer-content");
   const copyBtn = document.getElementById("btn-copy-md");
@@ -16,21 +36,34 @@ async function initMdViewer() {
   }
 
   if (copyBtn) {
-    copyBtn.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(codeBlock.textContent);
-        const originalText = copyBtn.textContent;
-        copyBtn.textContent = "Copié dans le presse-papiers !";
-        setTimeout(() => {
-          copyBtn.textContent = originalText;
-        }, 2000);
-      } catch (error) {
-        copyBtn.textContent = "Erreur lors de la copie";
-      }
-    });
+    bindCopyButton(
+      copyBtn,
+      () => codeBlock.textContent,
+      "Copié dans le presse-papiers !",
+      "Échec de la copie",
+    );
   }
+}
+
+function initCodeCopyButtons() {
+  document.querySelectorAll(".highlight pre > code").forEach((codeBlock) => {
+    const container = codeBlock.closest(".highlight");
+    if (!container || container.querySelector(".code-copy-button")) return;
+
+    container.classList.add("code-copy-container");
+
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "btn btn--secondary code-copy-button";
+    button.textContent = "Copier le code";
+    button.setAttribute("aria-label", "Copier le bloc de code");
+    container.append(button);
+
+    bindCopyButton(button, () => codeBlock.textContent, "Copié !", "Échec de la copie");
+  });
 }
 
 document.addEventListener("DOMContentLoaded", () => {
   initMdViewer();
+  initCodeCopyButtons();
 });

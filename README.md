@@ -11,7 +11,7 @@ Boîte à outils personnelle construite avec **Hugo** et le thème [Hugo Foxx](h
 - `content/` : pages Markdown rangées dans les sections `Guides` et `Ressources novelWriter`.
 - `static/modeles/` : fichiers sources téléchargeables.
 - `assets/css/hugo-foxx/custom.css` : adaptations visuelles.
-- `static/js/custom.js` : chargement et copie du modèle Markdown.
+- `static/js/custom.js` : copie des modèles Markdown et des blocs de code.
 - `.github/workflows/hugo.yml` : compilation et déploiement GitHub Pages.
 
 ## Développement local
@@ -24,17 +24,17 @@ cd ressources-ecriture
 hugo server
 ```
 
-Si le dépôt est déjà cloné sans son thème, initialisez le sous-module avec :
+Si le dépôt est déjà cloné sans son thème, initialiser le sous-module avec :
 
 ```sh
 git submodule update --init --recursive
 ```
 
-Pour vérifier la version de production localement, exécutez `hugo --gc --minify`. Le site généré se trouve dans `public/`, dossier qui n’a pas à être commité.
+Pour vérifier la version de production localement, exécuter `hugo --gc --minify`. Le site généré se trouve dans `public/`, dossier qui n’a pas à être commité.
 
 ## Déploiement sur GitHub Pages
 
-Dans les paramètres du dépôt GitHub, choisissez **Settings > Pages > Build and deployment > Source: GitHub Actions**. Le workflow `.github/workflows/hugo.yml` compile le site et le déploie automatiquement à chaque push sur `main`. Il peut aussi être lancé manuellement depuis l’onglet **Actions**.
+Dans les paramètres du dépôt GitHub, choisir **Settings > Pages > Build and deployment > Source: GitHub Actions**. Le workflow `.github/workflows/hugo.yml` compile le site et le déploie automatiquement à chaque push sur `main`. Il peut aussi être lancé manuellement depuis l’onglet **Actions**.
 
 L’adresse du site et son chemin de base sont configurés dans `hugo.toml`. Le workflow reconstruit le site à chaque déploiement : il n’est pas nécessaire de versionner `public/`.
 
