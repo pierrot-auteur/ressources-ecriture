@@ -1,7 +1,7 @@
 ---
 title: "Dialogues dans un roman : ponctuation et mise en page"
 date: 2026-12-03
-weight: 20
+weight: 30
 description: "Présenter les dialogues d’un roman et les articuler avec la narration, les gestes et les incises."
 ---
 

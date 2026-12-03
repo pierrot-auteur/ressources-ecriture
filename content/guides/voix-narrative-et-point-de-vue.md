@@ -1,7 +1,7 @@
 ---
 title: "Voix narrative et point de vue"
 date: 2026-12-03
-weight: 40
+weight: 10
 description: "Distinguer la personne du récit de son point de vue et choisir les informations accessibles au lecteur."
 ---
 

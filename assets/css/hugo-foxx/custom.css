@@ -9,6 +9,10 @@
   display: none;
 }
 
+#section #feed article.list > span > time {
+  display: none;
+}
+
 @media only screen and (min-width: 1025px) {
   #main-menu {
     display: flex;

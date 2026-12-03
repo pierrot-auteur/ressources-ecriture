@@ -1,7 +1,7 @@
 ---
 title: "Les temps du récit"
 date: 2026-12-03
-weight: 30
+weight: 20
 description: "Choisir les temps d’un récit au passé ou au présent et les faire varier avec cohérence."
 ---
 
