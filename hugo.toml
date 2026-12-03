@@ -38,6 +38,13 @@ parent = "guides"
 weight = 10
 
 [[menus.main]]
+name = "Dialogues dans un roman"
+identifier = "dialogues-dans-un-roman"
+pageRef = "/guides/dialogues-dans-un-roman"
+parent = "guides"
+weight = 20
+
+[[menus.main]]
 name = "Ressources novelWriter"
 identifier = "novel-writing"
 pageRef = "/modeles-novelwriter"
