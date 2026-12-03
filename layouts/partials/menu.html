@@ -1,4 +1,4 @@
-{{ "<!-- menu.html -->" | safeHTML }}
+{{- /* Override du site : lien de section et commande de dépliage restent distincts. */ -}}
 {{- $menuID := .menuID }}
 {{- $page := .page }}
 {{- $main := eq $menuID "main" }}
@@ -14,7 +14,7 @@
             {{- end -}}
         </strong>
         <ul class="presentation">
-            {{ partial "inline/menu/walk.html" (dict "page" $page "menuID" $menuID "menuEntries" .) }}
+            {{ partial "inline/menu/walk.html" (dict "page" $page "menuEntries" .) }}
         </ul>
     </nav>
 {{- end }}
@@ -23,8 +23,6 @@
 
 {{- define "partials/inline/menu/walk.html" -}}
     {{- $page := .page }}
-    {{- $menuID := .menuID }}
-    {{- $main := eq $menuID "main" }}
     {{ range .menuEntries -}}
         {{- $name := .Name }}
         {{- $class := .Params.class }}
@@ -53,11 +51,11 @@
         <li{{ if or .Children $class }} class="{{ if .Children }}menu-parent {{ end }}{{ $class }}"{{ end }}>
             {{- if .Children }}
                 {{- if $hasDestination }}
-                    {{- template "menuItem" dict "attrs" $attrs "name" $name "desc" $desc "icon" $icon "identifier" $identifier "u" $u }}
+                    {{- template "menuItem" dict "attrs" $attrs "name" $name "desc" $desc "icon" $icon "u" $u }}
                 {{- end }}
-                {{- template "menuItemWithChildren" dict "item" . "hasDestination" $hasDestination "name" $name "desc" $desc "menuID" $menuID "page" $page }}
+                {{- template "menuItemWithChildren" dict "item" . "hasDestination" $hasDestination "name" $name "desc" $desc "page" $page }}
             {{- else }}
-                {{- template "menuItem" dict "attrs" $attrs "name" $name "desc" $desc "icon" $icon "identifier" $identifier "u" $u }}
+                {{- template "menuItem" dict "attrs" $attrs "name" $name "desc" $desc "icon" $icon "u" $u }}
             {{- end }}
         </li>
     {{- end }}

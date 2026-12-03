@@ -1,1 +1,13 @@
-<script type="module" src="{{ .Get 0 | relURL }}"></script>
+{{- $assetPath := .Get 0 -}}
+{{- with resources.Get $assetPath -}}
+    {{- $script := . | minify -}}
+    {{- if eq hugo.Environment "development" -}}
+        <script type="module" src="{{ $script.RelPermalink }}"></script>
+    {{- else -}}
+        {{- with $script | fingerprint "sha256" -}}
+            <script type="module" src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous"></script>
+        {{- end -}}
+    {{- end -}}
+{{- else -}}
+    {{- errorf "script shortcode: asset %q not found. See %s" $assetPath .Position -}}
+{{- end -}}

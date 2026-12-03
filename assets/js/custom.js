@@ -9,6 +9,7 @@ function bindCopyButton(button, getText, copiedText, errorText) {
       await navigator.clipboard.writeText(getText());
       button.textContent = copiedText;
     } catch (error) {
+      console.error("Could not copy text to the clipboard.", error);
       button.textContent = errorText;
     }
 
@@ -30,6 +31,7 @@ async function initMdViewer() {
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       codeBlock.textContent = await response.text();
     } catch (error) {
+      console.error("Could not load the Markdown template.", error);
       codeBlock.textContent =
         "Impossible de charger le fichier Markdown automatiquement.";
     }
@@ -63,7 +65,14 @@ function initCodeCopyButtons() {
   });
 }
 
+function initPrintButton() {
+  document.querySelectorAll("[data-print-page]").forEach((button) => {
+    button.addEventListener("click", () => window.print());
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   initMdViewer();
   initCodeCopyButtons();
+  initPrintButton();
 });

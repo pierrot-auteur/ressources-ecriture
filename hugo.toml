@@ -1,16 +1,18 @@
 baseURL = "https://pierrot-auteur.github.io/ressources-ecriture/"
 title = "Ressources d’écriture"
-locale = "fr-FR"
 defaultContentLanguage = "fr"
 enableGitInfo = true
 enableRobotsTXT = true
 theme = "hugo-foxx"
 
+[languages.fr]
+locale = "fr-FR"
+
 [markup.goldmark.renderer]
+# Autorise le HTML des pages éditoriales de confiance ; voir le README.
 unsafe = true
 
 [params]
-title = "Ressources d’écriture"
 description = "Conseils d’écriture, repères typographiques et ressources pour novelWriter."
 
 [params.style.light]

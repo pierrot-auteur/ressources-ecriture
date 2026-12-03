@@ -11,12 +11,12 @@ Boîte à outils personnelle construite avec **Hugo** et le thème [Hugo Foxx](h
 - `content/` : pages Markdown rangées dans les sections `Guides` et `Ressources novelWriter`.
 - `static/modeles/` : fichiers sources téléchargeables.
 - `assets/css/hugo-foxx/custom.css` : adaptations visuelles.
-- `static/js/custom.js` : copie des modèles Markdown et des blocs de code.
+- `assets/js/custom.js` : copie des modèles Markdown et des blocs de code, et impression du pense-bête ; traitée par le pipeline d’assets Hugo.
 - `.github/workflows/hugo.yml` : compilation et déploiement GitHub Pages.
 
 ## Développement local
 
-Hugo Extended 0.168 ou supérieur est requis. Pour cloner le dépôt avec le thème :
+Hugo Extended 0.168.0 est requis, comme dans la CI. Pour cloner le dépôt avec le thème :
 
 ```sh
 git clone --recurse-submodules https://github.com/pierrot-auteur/ressources-ecriture.git
@@ -31,6 +31,13 @@ git submodule update --init --recursive
 ```
 
 Pour vérifier la version de production localement, exécuter `hugo --gc --minify`. Le site généré se trouve dans `public/`, dossier qui n’a pas à être commité.
+
+## Maintenance
+
+- `themes/hugo-foxx/` est verrouillé par le pointeur du sous-module Git ; les mises à jour du thème se font en révisant ce pointeur.
+- Les overrides dans `layouts/` adaptent le titre, le menu et le panneau d’actions aux besoins du site. `assets/js/hugo-foxx.js` remplace volontairement le script homonyme du thème pour conserver le suivi du sommaire et intégrer les actions de page sans afficher les contrôles BionRead, partage et impression intégrés au thème.
+- Goldmark autorise le HTML brut car les pages utilisent des composants éditoriaux HTML. Le contenu doit rester écrit et relu dans ce dépôt ; ne pas y publier du Markdown provenant de sources non fiables.
+- L’historique Git et les versions du sous-module constituent le suivi des changements ; un changelog séparé n’est pas utile tant que le site n’a pas de versions publiées distinctes.
 
 ## Déploiement sur GitHub Pages
 

@@ -8,7 +8,7 @@ aliases:
 ---
 
 <div class="doc-actions">
-  <button type="button" class="btn btn--primary" onclick="window.print()">Imprimer / Enregistrer en PDF</button>
+  <button type="button" class="btn btn--primary" data-print-page>Imprimer / Enregistrer en PDF</button>
 </div>
 {{< script "js/custom.js" >}}
 

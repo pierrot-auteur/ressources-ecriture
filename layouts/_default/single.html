@@ -8,7 +8,7 @@
 {{- $dateMachine := .Date | time.Format "2006-01-02T15:04:05-07:00" }}
 {{- $dateHuman := .Date | time.Format ":date_long" }}
 
-{{- if eq .Params.type (or "post" "posts") }}
+{{- if in (slice "post" "posts") (lower .Params.type) }}
 <header>
     {{- if $authors }}
         {{- if $notMultiAuthor }}
@@ -27,7 +27,7 @@
 
 <article id="main-article" role="document" data-pagefind-body>
 
-    {{- if eq .Params.type (or "article" "articles") }}
+    {{- if in (slice "article" "articles") (lower .Params.type) }}
     <header class="article">
         <time datetime="{{ $dateMachine }}">{{ $dateHuman }}</time>
         {{- partial "page/title.html" . }}

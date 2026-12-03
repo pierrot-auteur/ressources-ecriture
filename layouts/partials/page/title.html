@@ -1,9 +1,9 @@
 {{- $subtitle := .Params.Subtitle }}
-{{- $isPost := eq (lower .Params.type) (or "post" "articles") }}
+{{- $hasPagefindTitle := in (slice "post" "posts" "article" "articles") (lower .Params.type) }}
 {{- if $subtitle }}
 <hgroup>
     <h1 id="title"
-        {{- if $isPost }}
+        {{- if $hasPagefindTitle }}
             data-pagefind-meta="title"
         {{- end }}
         >{{ .Title }}</h1>
@@ -11,7 +11,7 @@
 </hgroup>
 {{- else }}
 <h1 id="title"
-    {{- if $isPost }}
+    {{- if $hasPagefindTitle }}
         data-pagefind-meta="title"
     {{- end }}
     >{{ .Title }}</h1>
